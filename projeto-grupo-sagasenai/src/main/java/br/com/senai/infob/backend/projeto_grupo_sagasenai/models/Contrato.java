@@ -31,19 +31,25 @@ public class Contrato {
     @Column (name = "processo")
     private String processo;
 
-    @Column (name = "área")
-    private String área;
+    @Column (name = "area")
+    private String area;
+
+    @ManyToOne
+    @JoinColumn(name="usuario_id")
+    private Usuario usuario;
 
     public Contrato() {
     }
 
-    public Contrato(Integer id, String nome, String código, LocalDate data, String processo, String área) {
+    public Contrato(Integer id, String nome, String código, LocalDate data, String processo, String area,
+            Usuario usuario) {
         this.id = id;
         this.nome = nome;
         this.código = código;
         this.data = data;
         this.processo = processo;
-        this.área = área;
+        this.area = area;
+        this.usuario = usuario;
     }
 
     public Integer getId() {
@@ -86,17 +92,23 @@ public class Contrato {
         this.processo = processo;
     }
 
-    public String getÁrea() {
-        return área;
+    public String getArea() {
+        return area;
     }
 
-    public void setÁrea(String área) {
-        this.área = área;
+    public void setArea(String area) {
+        this.area = area;
     }
 
-    @ManyToOne
-    @JoinColumn(name="usuario_id")
-    private Usuario usuario; 
+    public Usuario getUsuario() {
+        return usuario;
+    }
+
+    public void setUsuario(Usuario usuario) {
+        this.usuario = usuario;
+    } 
 
     
+
+
 }
