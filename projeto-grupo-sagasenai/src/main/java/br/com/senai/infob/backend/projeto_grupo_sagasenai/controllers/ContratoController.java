@@ -22,7 +22,7 @@ public class ContratoController {
     private ContratoService contratoService;
 
 
-    @PostMapping ("/cadastrar")
+   @PostMapping ("/cadastrar")
     public Contrato salvar(@org.springframework.web.bind.annotation.RequestBody  Contrato contrato) {
         return contratoService.salvar(contrato);
     }
@@ -31,7 +31,7 @@ public class ContratoController {
     @GetMapping("/listar")
     public List<Contrato> listar() {
         return contratoService.Listar();
-    }
+    } 
 
 
     @GetMapping ("/buscar-por-id/{id}")
