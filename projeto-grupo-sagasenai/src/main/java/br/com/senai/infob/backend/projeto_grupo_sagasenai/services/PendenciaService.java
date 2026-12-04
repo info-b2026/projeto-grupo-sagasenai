@@ -29,4 +29,3 @@ public class PendenciaService {
         pendenciaRepository.deleteById(id);
     }
 }
-3hfryui
