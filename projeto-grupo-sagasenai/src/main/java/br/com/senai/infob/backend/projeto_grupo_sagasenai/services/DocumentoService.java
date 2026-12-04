@@ -1,9 +1,12 @@
 package br.com.senai.infob.backend.projeto_grupo_sagasenai.services;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import br.com.senai.infob.backend.projeto_grupo_sagasenai.models.Documento;
+import br.com.senai.infob.backend.projeto_grupo_sagasenai.repositories.DocumentoRepository;
 
 @Service 
 public class DocumentoService {
