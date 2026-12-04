@@ -16,7 +16,7 @@ import br.com.senai.infob.backend.projeto_grupo_sagasenai.models.Documento;
 import br.com.senai.infob.backend.projeto_grupo_sagasenai.services.DocumentoService;
 
 @RestController 
-@RequestMapping ("/contrato")
+@RequestMapping ("/documento")
 public class DocumentoController {
     @Autowired 
     private DocumentoService documentoService;
